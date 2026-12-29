@@ -1,0 +1,23 @@
+{
+  "etiqueta": "v20.3",
+  "titulo": "Fumio 20.3",
+  "notas": "Versión con clave de actualización nueva: instalar a mano una vez. Conduces: ✕ para eliminar los servicios «No realizado»; cotizaciones en una sola página.",
+  "archivos": [
+    {
+      "nombre": "FactServi-Setup-20.3.exe",
+      "sha256": "2b0b14ae0e8fb18a5b45ab7b93f8c1a8fd16159cf091087b280b0386b5986d43",
+      "partes": [
+        "partes/FactServi-Setup-20.3.exe.001",
+        "partes/FactServi-Setup-20.3.exe.002"
+      ]
+    },
+    {
+      "nombre": "FactServi-Terminal-Setup-20.3.exe",
+      "sha256": "894a94e2e3fe3c1338cabc5fe05c8c8d7be5c68f9e313157dfa72819658beb29",
+      "partes": [
+        "partes/FactServi-Terminal-Setup-20.3.exe.001",
+        "partes/FactServi-Terminal-Setup-20.3.exe.002"
+      ]
+    }
+  ]
+}
