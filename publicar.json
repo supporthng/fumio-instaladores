@@ -1,0 +1,23 @@
+{
+  "etiqueta": "v20.4",
+  "titulo": "Fumio 20.4",
+  "notas": "Marca FactServi en todas las pantallas del programa y del instalador.",
+  "archivos": [
+    {
+      "nombre": "FactServi-Setup-20.4.exe",
+      "sha256": "de6c504671afa31c067d4044d62da309d937499bd78100410a8023bdc32cc3fd",
+      "partes": [
+        "partes/FactServi-Setup-20.4.exe.001",
+        "partes/FactServi-Setup-20.4.exe.002"
+      ]
+    },
+    {
+      "nombre": "FactServi-Terminal-Setup-20.4.exe",
+      "sha256": "81bfcddd751612cd8b9d6e6afb12063949285fca0fadddc5bd70a286a133d3bf",
+      "partes": [
+        "partes/FactServi-Terminal-Setup-20.4.exe.001",
+        "partes/FactServi-Terminal-Setup-20.4.exe.002"
+      ]
+    }
+  ]
+}
